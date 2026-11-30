@@ -6,6 +6,8 @@ This is a 600x600 size DIY printer that can be built without spending a fortune.
 
 I encourage the use of second hand parts and will not provide any complete BOM (listing specific new components/brands). 
 
+The build is not difficult if you have some experience with diy printers. That said, there is no assembly manual and you have to remix/design some parts to fit your own components. Refer to the CAD-model and the build series on Youtube to figure out how I built mine.
+ 
 > [!NOTE]
 >I consider this to be a prototype. You have to design some custom part to match your own heat bed installation. My cover plates are specific to the heat beds I have. You will also have to customize some of the panels in the skirt.
 
