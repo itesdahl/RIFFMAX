@@ -9,7 +9,7 @@ I encourage the use of second hand parts and will not provide any complete BOM (
 The build is not difficult if you have some experience with diy printers. That said, there is no assembly manual and you have to remix/design some parts to fit your own components. Refer to the CAD-model and the build series on Youtube to figure out how I built mine.
  
 > [!NOTE]
->I consider this to be a prototype. You have to design some custom part to match your own heat bed installation. My cover plates are specific to the heat beds I have. You will also have to customize some of the panels in the skirt.
+>I consider this to be a prototype. My printer is working well and I have no plans of designing a mk2 (last famous words)
 
 ## Some key information about my RIFF MAX build:
 
