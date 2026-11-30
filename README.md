@@ -28,7 +28,7 @@ The build is not difficult if you have some experience with diy printers. That s
 - 4 x 360W 24V power supplies 
 - 1 x 3.8A 5V power supply 
 
-
+![CAD model2](zgear.png)
 ### Cutting extrusions for the frame
 - 4x2040 880mm for X
 - 4x2040 775mm for Y 
