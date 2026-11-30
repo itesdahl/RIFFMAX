@@ -44,7 +44,7 @@ The build is not difficult if you have some experience with diy printers. That s
 
 >[!TIP]
 >Check the frame for squareness and adjust/correct  as needed.
->Mount the 4 z-motor mounts with M5 10mm bolts. The motor mounts makes the frame more rigid. Check the frame again for squareness.
+>Mount the 4 z-motor mounts with M5 10mm bolts. The motor mounts makes the frame more rigid. Check the frame again for squareness. Do not skip the braces or top corner brackets. (if you enclose the printer with panels, you can replace the top brackets with those external panels. )
 
 
 ![CAD model](RIFF_MAX.png)
