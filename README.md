@@ -7,7 +7,7 @@ This is a 600x600 size DIY printer that can be built without spending a fortune.
 I encourage the use of second hand parts and will not provide any complete BOM (listing specific new components/brands). 
 
 > [!NOTE]
->I consider this to be a prototype. You have to design some custom part to match your own heat bed installation. My cover plates are specific to the heat beds I have.
+>I consider this to be a prototype. You have to design some custom part to match your own heat bed installation. My cover plates are specific to the heat beds I have. You will also have to customize some of the panels in the skirt.
 
 ## Some key information about my RIFF MAX build:
 
@@ -24,7 +24,7 @@ I encourage the use of second hand parts and will not provide any complete BOM (
 - 5:1 gear reduction on the z axis lead screws
 - Dragonburner with Sherpa micro 
 - 4 x 360W 24V power supplies 
-- 1 x 50W 5V power supply 
+- 1 x 3.8A 5V power supply 
 
 
 ### Cutting extrusions for the frame
