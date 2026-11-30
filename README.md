@@ -40,7 +40,7 @@ The build is not difficult if you have some experience with diy printers. That s
 - 1x2020 711mm for X (meassure this one before cutting)
 
 ### (Optional) Cutting extrusions for the heastbeds
--  4x2040 850mm for the bed (change to match your heat bed type/layout)  
+-  4x2040 850mm for the bed (change qty to match your heat bed type/layout)  
 
 >[!TIP]
 >Check the frame for squareness and adjust/correct  as needed.
