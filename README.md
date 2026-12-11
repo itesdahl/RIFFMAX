@@ -6,7 +6,7 @@ This is a 600x600 size DIY printer that can be built without spending a fortune.
 
 I encourage the use of second hand parts and will not provide any complete BOM (listing specific new components/brands). 
 
-The build is not difficult if you have some experience with diy printers. That said, there is no assembly manual and you have to remix/design some parts to fit your own components. Refer to the CAD-model https://drive.google.com/drive/folders/1o_S8GILGgaySU2zEhTNwH5KgECcIA1aw?usp=drive_link
+The build is not difficult if you have some experience with diy printers. That said, there is no assembly manual and you have to remix/design some parts to fit your own components. Refer to the CAD-model in the CAD folder or the very large single step file: https://drive.google.com/drive/folders/1o_S8GILGgaySU2zEhTNwH5KgECcIA1aw?usp=drive_link
 to figure out how I built mine. The Voron assembly manual for Voron 2.4 might be of some help for assembling the z-gear mechanism. It's different but similar.
  
 > [!NOTE]
