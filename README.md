@@ -18,8 +18,8 @@ Build videos: https://www.youtube.com/playlist?list=PLTL7fGSeKc7w
 - Build plate 600 x 600 (assembly with 4 pcs 300x300 heat beds) 
 - 2020 and 2040 extrusions 
 - Flying gantry
-- SKR 1.4 turbo and SKR Pico controller boards (use whatever you have that have enough drivers and can run Klipper)
-- Radxa Rock 3C SBC (or a Pi. SBC with 3-4 USB ports recommended)
+- SKR 1.4 turbo (via UART) and SKR Pico (via USB) controller boards (use whatever you have that have enough drivers and can run Klipper)
+- Radxa Rock 3C SBC (or a Pi. SBC with 2-4 USB ports recommended)
 - MGN 12H rails/carriage on X, Y and Z. 
 - Cartesian (the belts are a bit too long for corexy) 
 - 9mm belts on Y. 6mm belt on X
